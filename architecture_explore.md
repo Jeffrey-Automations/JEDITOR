@@ -14,7 +14,7 @@ JEditor 是以 PySide6（Qt for Python）寫成的程式碼編輯器，功能涵
 | 項目 | 內容 |
 | --- | --- |
 | 語言 / 版本 | Python 3.11+（CI 測 3.11 ～ 3.14） |
-| UI 框架 | PySide6 6.12.0；視窗樣式是內建主題（`jeditor_dark` / `jeditor_light`，QSS 由色票組成），qt-material 的樣式仍可選 |
+| UI 框架 | PySide6 6.12.1；視窗樣式是內建主題（`jeditor_dark` / `jeditor_light`，QSS 由色票組成），qt-material 的樣式仍可選 |
 | 主要相依 | `jedi`（Python 補全）、`ruff`（診斷）、`yapf` / `pycodestyle`（格式化與檢查）、`gitpython`、`watchdog`、`qtconsole` + `IPython`、`langchain_openai` + `langchain_core`、`anthropic`、`tree-sitter` 與三個文法套件（`tree-sitter-python` / `-javascript` / `-json`）、`debugpy`、`frontengine` |
 | 測試 | pytest + pytest-qt，120 個測試檔、約 21,900 行 |
 | 靜態分析 | ruff、SonarCloud（`sonar.sources=je_editor`）、Codacy、bandit |
